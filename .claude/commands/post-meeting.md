@@ -1,3 +1,9 @@
+---
+description: Post-meeting debrief from Fireflies — extracts action items and board updates
+argument-hint: [client-name or meeting keyword]
+model: sonnet
+---
+
 # Post-Meeting Debrief
 
 Pull the most recent meeting transcript from Fireflies, extract action items, and prepare board updates for review. Nothing gets committed to any board until explicitly approved.
